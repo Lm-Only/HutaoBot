@@ -266,5 +266,6 @@ export {
     videoToWebp2,
     writeExifImg2,
     writeExifVid2,
-    writeExif2
+    writeExif2,
+    addExifMetadata
 };
