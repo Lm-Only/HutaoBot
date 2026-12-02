@@ -134,8 +134,7 @@ async function videoToWebp2(media) {
             '-loop', '0',
 
             // Compressão para vídeos longos.
-            '-quality', '1',
-            '-compression_level', '6',
+            '-compression_level', '1',
             '-preset', 'picture',
 
             tmpFileOut
