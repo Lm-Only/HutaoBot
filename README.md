@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://wa.me/559284828701?text=/ajuda">
+  <a href="https://wa.me/558598648409?text=/ajuda">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
   </a>
    <a href="https://yuta-apis.xyz">
@@ -32,7 +32,7 @@
 ---
 ## ⚠️ ATENÇÃO
 > [!IMPORTANT]
-> **Para acessar o bot, é necessário adquirir uma key. Por apenas 35,00R$ você recebe uma chave de acesso, que permite utilização do bot. Inclui uma mensalidade de 2,50R$ [__Fale Conosco__](https://wa.me/559284828701?text=Comprar%20HutaoBot-MD%20V10.0.0)**
+> **Para acessar o bot, é necessário adquirir uma key. Por apenas 30,00R$ você recebe uma chave de acesso, que permite utilização do bot. [__Fale Conosco__](https://wa.me/558598648409?text=Comprar%20HutaoBot-MD%20V10.0.0)**
 
 <details>
   <summary>
